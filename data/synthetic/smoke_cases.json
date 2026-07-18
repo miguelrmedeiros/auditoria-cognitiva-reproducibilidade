@@ -1,0 +1,40 @@
+[
+  {
+    "case_id": "C0001",
+    "cenario": "compra_normal",
+    "okr": "Aumentar conformidade do processo de compras",
+    "kpi": "caso aderente ao fluxo to-be",
+    "desvio": "sem_desvio",
+    "evidencias": [
+      "Solicitacao registrada antes da cotacao.",
+      "Cotacao aprovada pelo gestor responsavel.",
+      "Ordem de compra emitida antes do recebimento.",
+      "Pagamento realizado apos recebimento."
+    ]
+  },
+  {
+    "case_id": "C0002",
+    "cenario": "atraso",
+    "okr": "Reduzir tempo medio de aprovacao",
+    "kpi": "dias entre solicitacao e aprovacao",
+    "desvio": "atraso",
+    "evidencias": [
+      "Solicitacao aberta em 2026-06-01.",
+      "Aprovacao registrada apenas em 2026-06-19.",
+      "E-mail do solicitante mencionou urgencia em 2026-06-08.",
+      "Nao houve justificativa formal para a espera."
+    ]
+  },
+  {
+    "case_id": "C0003",
+    "cenario": "aprovacao_informal",
+    "okr": "Reduzir aprovacoes informais",
+    "kpi": "percentual de casos com aprovacao informal",
+    "desvio": "aprovacao_informal",
+    "evidencias": [
+      "Pedido seguiu para ordem de compra antes da aprovacao formal no ERP.",
+      "E-mail do gestor dizia 'pode seguir' antes do registro oficial.",
+      "Aprovacao formal foi registrada dois dias depois da ordem de compra."
+    ]
+  }
+]

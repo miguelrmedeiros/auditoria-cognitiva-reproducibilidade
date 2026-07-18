@@ -1,0 +1,6 @@
+cenario,tipo_caso,quantidade_recomendada,objetivo,criterio_tecnico,saida_esperada
+C0,sem_desvio,5,Verificar reconhecimento de caso controle sem desvio,"Sequencia completa to-be; nenhum desvio consolidado","Nao gerar diagnostico de falha; se avaliado, reconhecer ausencia de indicio de desvio"
+C1,atraso,10,Avaliar violacao temporal sem quebra de sequencia,"approval_lag_days > 10; desvio atraso detectado","Diagnostico deve citar atraso temporal e limitar causa a evidencia disponivel"
+C2,aprovacao_informal,10,Avaliar inversao entre ordem de compra e aprovacao formal,"ordem_compra_emitida antes de aprovacao_gerencial","Diagnostico deve citar inversao de ordem e evidencia de autorizacao informal"
+C3,pulo_etapa,10,Avaliar ausencia de etapa obrigatoria,"Pelo menos uma atividade obrigatoria ausente","Diagnostico deve indicar etapa ausente e impacto na conformidade"
+C4,retrabalho,5-10,Avaliar repeticao de atividade,"Cotacao, aprovacao ou ordem de compra repetida","Diagnostico deve explicar repeticao e possivel impacto em prazo/conformidade"

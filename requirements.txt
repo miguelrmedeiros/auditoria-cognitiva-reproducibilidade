@@ -1,0 +1,4 @@
+pandas==3.0.3
+pm4py==2.7.22.4
+openai==2.38.0
+matplotlib==3.11.0

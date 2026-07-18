@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+key.txt
+.env
+results/
+evidencias_validacao/
+.matplotlib/
+*.log

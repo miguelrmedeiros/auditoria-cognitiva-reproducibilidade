@@ -1,0 +1,19 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+LICENSE text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf
+VERSION text eol=lf
+
+# Large frozen inputs are published with deterministic CRLF.
+data/synthetic/comunicacoes_fase_3_v0_1.json text eol=crlf
+data/synthetic/comunicacoes_v0_1.json text eol=crlf
+data/synthetic/event_log_v0_1.csv text eol=crlf
+fixtures/llm/fase_3_llm_diagnostics_v0_1.jsonl text eol=crlf
+fixtures/llm/llm_diagnostics_v0_1.jsonl text eol=crlf
