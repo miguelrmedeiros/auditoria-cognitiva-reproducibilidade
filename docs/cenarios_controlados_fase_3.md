@@ -1,7 +1,7 @@
 # Cenarios Controlados Da Fase 3
 
 Data: 2026-07-07
-Status: **preparado para execucao**
+Status: **executado**
 
 ## Objetivo
 
@@ -35,26 +35,24 @@ Os cenarios abaixo nao ampliam o escopo do MVP v0.1. Eles apenas organizam exper
 | C3 | `pulo_etapa` | Avaliar deteccao de ausencia de etapa obrigatoria. | Uma etapa to-be esta ausente, como cotacao, aprovacao, recebimento ou pagamento. | Justificativa operacional, urgencia ou indicio de registro incompleto. | Desvio estrutural associado ao OKR 2. |
 | C4 | `retrabalho` | Avaliar deteccao de repeticao de atividade. | Cotacao, aprovacao ou ordem de compra aparece mais de uma vez no mesmo caso. | Mensagem de correcao, divergencia de valor, fornecedor ou documento. | Desvio operacional associado a OKR 1 e OKR 2. |
 
-## Plano De Amostra
+## Amostra Executada
 
-A Fase 3 deve trabalhar com uma amostra avaliavel de 30 a 50 diagnosticos. Para manter equilibrio entre tipos de desvio e permitir avaliacao humana simples, a amostra recomendada e:
+A Fase 3 trabalhou com uma amostra controlada de 40 diagnósticos. Os casos
+elegíveis foram ordenados por `case_id`, e os primeiros registros de cada
+cenário foram selecionados até completar as cotas. A seleção foi, portanto,
+determinística e não probabilística.
 
-| Grupo | Quantidade recomendada | Observacao |
+| Grupo | Quantidade executada | Observacao |
 | --- | ---: | --- |
-| Controle `sem_desvio` | 5 | Usado para calibrar leitura de nao desvio; pode nao ir ao LLM se nao houver desvio. |
+| Controle `sem_desvio` | 5 | Usado para verificar ausência de falso positivo. |
 | `atraso` | 10 | Importante para avaliar desvio temporal e OKR 1. |
 | `aprovacao_informal` | 10 | Importante para avaliar risco de governanca e OKR 3. |
 | `pulo_etapa` | 10 | Importante para avaliar conformidade estrutural e OKR 2. |
-| `retrabalho` | 5 a 10 | Complementa a avaliacao de recorrencia/correcao. |
+| `retrabalho` | 5 | Complementa a avaliacao de recorrencia/correcao. |
 
-Quantidade alvo recomendada: **40 diagnosticos avaliaveis**.
-
-Se o tempo ficar apertado, o minimo aceitavel e avaliar 30 diagnosticos, preservando pelo menos:
-
-- 8 casos de `atraso`;
-- 8 casos de `aprovacao_informal`;
-- 8 casos de `pulo_etapa`;
-- 6 casos de `retrabalho` ou combinacao com controles.
+Todos os casos possuíam evidência textual. Vinte reutilizaram comunicações da
+base principal e vinte receberam comunicações sintéticas geradas para completar
+a cobertura da Fase 3, totalizando 100 comunicações.
 
 ## Criterios De Aceite Por Cenario
 
@@ -134,4 +132,6 @@ Ao final da execucao dos cenarios controlados, devem existir:
 
 ## Decisao
 
-Os cenarios controlados da Fase 3 estao preparados. O proximo passo e aplicar o instrumento de avaliacao humana e selecionar ou gerar a amostra de diagnosticos.
+Os cenários controlados foram executados e preservados no pacote. A seleção
+por cotas assegura cobertura dos cinco cenários, mas não permite inferência
+estatística nem substitui amostragem probabilística.

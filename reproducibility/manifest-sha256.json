@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "package_version": "0.2.0",
+  "package_version": "0.2.1",
   "algorithm": "SHA-256",
   "file_count": 40,
   "files": [
@@ -31,14 +31,14 @@
     {
       "path": "README.md",
       "category": "project_control",
-      "size_bytes": 3578,
-      "sha256": "4bd3f5dcd9631880e79834a5ac9c92a531f258b5853f3df64cfb936ff9246846"
+      "size_bytes": 3861,
+      "sha256": "c374773577a73909164b3ee5022b4864f96dad7cc54ffa35fd96468cd026e713"
     },
     {
       "path": "VERSION",
       "category": "project_control",
       "size_bytes": 6,
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "path": "data/synthetic/comunicacoes_fase_3_v0_1.json",
@@ -79,8 +79,8 @@
     {
       "path": "docs/cenarios_controlados_fase_3.md",
       "category": "method_documentation",
-      "size_bytes": 7834,
-      "sha256": "7646c5b2f368d0b05439ab216552b5a18eb363362cc47e01be1b3f8ac46312ac"
+      "size_bytes": 7841,
+      "sha256": "918bb847fd598f9d38878366867d7388b92e0a0280fede791d25125ee44dad0c"
     },
     {
       "path": "docs/dados_sinteticos_v0_1.md",
@@ -97,20 +97,20 @@
     {
       "path": "docs/instrumento_avaliacao_humana_fase_3.md",
       "category": "method_documentation",
-      "size_bytes": 8631,
-      "sha256": "a8d030778ed0ca7b41ee533655925191d5d0ab381de7ef35f04a27d3778a2f87"
+      "size_bytes": 9577,
+      "sha256": "64a32304a4d654d7bd61608a70d70caea0fe075083f17a83bf2b8e9d2d814cc4"
     },
     {
       "path": "docs/prompts.md",
       "category": "prompt_documentation",
-      "size_bytes": 2831,
-      "sha256": "7e92455af6993fbcf948ee4e2466e8779e933aef713f81b783847616b82de12d"
+      "size_bytes": 4410,
+      "sha256": "3facae31bb61315b7c1574354d558e2b22fed5b8d9ad2867c547429700efafe1"
     },
     {
       "path": "docs/protocolo_avaliacao.md",
       "category": "method_documentation",
-      "size_bytes": 718,
-      "sha256": "64d9ce2042eb6080d64b8cc73d522ecd8a73a109f94b38621ddf40df1adb34b9"
+      "size_bytes": 2363,
+      "sha256": "79827528331e7d6bb2365b5a1d5d190c2884d0c2047d0b6965210169ca4728cf"
     },
     {
       "path": "fixtures/llm/fase_3_llm_diagnostics_v0_1.jsonl",
@@ -133,20 +133,20 @@
     {
       "path": "reproducibility/MANUAL_REPRODUCAO_OUTRA_MAQUINA.md",
       "category": "reproducibility_control",
-      "size_bytes": 4416,
-      "sha256": "b6db58c2d42ae719153eec9d6e65ce0a9e3461ed679331f2660bc242a7c99a21"
+      "size_bytes": 4386,
+      "sha256": "4ec18d4033aea643eeafe1a8d67244120dfdc12c464fc810f3803d90f2859ee6"
     },
     {
       "path": "reproducibility/README.md",
       "category": "reproducibility_control",
       "size_bytes": 770,
-      "sha256": "4f9c543da5c7db16356a4c353cb666a86806ea018de9c27eb72b7d6e1aa4990e"
+      "sha256": "4fd8d4deb7110b6ce12630e0615aa0fb72416206aaf227350270dc2e2c22531a"
     },
     {
       "path": "reproducibility/environment.json",
       "category": "reproducibility_control",
       "size_bytes": 518,
-      "sha256": "6fd1129d442da7d4c795d66364917a7bee429ff097e187c247ec8a372f5438aa"
+      "sha256": "4ac9c4428058f30e7093ee6c6a0e2369bc3cd0d6fd6da32937cc5ff51834689b"
     },
     {
       "path": "requirements.txt",
@@ -163,8 +163,8 @@
     {
       "path": "scripts/verify_reproducibility.py",
       "category": "code",
-      "size_bytes": 12578,
-      "sha256": "5c39f76f976364e6e508c431add8bdefb4f19324d521ef230ff0a70e6be3e4db"
+      "size_bytes": 12771,
+      "sha256": "d3417ff1e417fbbfd668719f9f73ebae0c567c7c39d8a1d9e9227d23a1467535"
     },
     {
       "path": "src/__init__.py",

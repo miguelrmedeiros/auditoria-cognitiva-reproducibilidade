@@ -2,20 +2,20 @@
 
 ## 1. Objetivo
 
-Este manual descreve como verificar e executar o pacote 0.2.0 em uma instalação
+Este manual descreve como verificar e executar o pacote 0.2.1 em uma instalação
 limpa. O procedimento recomendado usa respostas LLM congeladas e, portanto,
 não exige credencial nem nova chamada à API.
 
 ## 2. Identificação obrigatória
 
-Use a tag `repro-v0.2.0`:
+Use a tag `repro-v0.2.1`:
 
 ```powershell
 git describe --tags --exact-match
 git rev-parse HEAD
 ```
 
-O primeiro comando deve retornar `repro-v0.2.0`. Registre o segundo valor no
+O primeiro comando deve retornar `repro-v0.2.1`. Registre o segundo valor no
 relatório de reprodução.
 
 ## 3. Requisitos
@@ -32,7 +32,7 @@ relatório de reprodução.
 ```powershell
 git clone https://github.com/miguelrmedeiros/auditoria-cognitiva-reproducibilidade.git tcc-reproducao
 Set-Location tcc-reproducao
-git checkout repro-v0.2.0
+git checkout repro-v0.2.1
 ```
 
 ## 5. Verificar antes de instalar
@@ -47,7 +47,7 @@ Resultado esperado:
 
 ```text
 REPRODUCIBILITY_OK
-package_version=0.2.0
+package_version=0.2.1
 ```
 
 Essa etapa valida:
@@ -96,10 +96,10 @@ O status final esperado é `ok`.
 
 Esse modo prepara a amostra controlada, materializa 40 respostas congeladas,
 aplica deterministicamente o instrumento assistido e gera as tabelas para
-revisão humana. Ele não gera os gráficos finais, pois isso exigiria tratar a
-avaliação assistida como validação humana independente.
+revisão humana. O preenchimento automático utiliza regras heurísticas e não
+equivale a avaliação humana independente.
 
-Depois da revisão por avaliador humano, salve o pacote validado como
+Depois da revisão humana, salve o pacote validado como
 `results/tables/fase_3_avaliacao_validacao_humana_pacote_v0_1.csv` e execute:
 
 ```powershell

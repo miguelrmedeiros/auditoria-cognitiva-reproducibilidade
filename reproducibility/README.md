@@ -1,4 +1,4 @@
-# Controles de reprodução 0.2.0
+# Controles de reprodução 0.2.1
 
 Esta pasta contém os controles independentes do pipeline científico.
 

@@ -10,10 +10,10 @@ produção de documentos ou dados corporativos reais.
 
 ## Versão reproduzível
 
-- Pacote: `0.2.0`.
-- Tag: `repro-v0.2.0`.
+- Pacote: `0.2.1`.
+- Tag: `repro-v0.2.1`.
 - Repositório: <https://github.com/miguelrmedeiros/auditoria-cognitiva-reproducibilidade>.
-- Commit da tag: `git rev-list -n 1 repro-v0.2.0`.
+- Commit da tag: `git rev-list -n 1 repro-v0.2.1`.
 - Python de referência: `3.12.13`.
 - Modelo registrado: `gpt-4.1-mini`.
 
@@ -35,7 +35,7 @@ A pasta `results/` é criada durante a execução e não é versionada.
 ```powershell
 git clone https://github.com/miguelrmedeiros/auditoria-cognitiva-reproducibilidade.git
 Set-Location auditoria-cognitiva-reproducibilidade
-git checkout repro-v0.2.0
+git checkout repro-v0.2.1
 py -3.12 -m venv .venv
 & '.\.venv\Scripts\python.exe' -m pip install --upgrade pip
 & '.\.venv\Scripts\python.exe' -m pip install -r requirements.txt
@@ -67,8 +67,11 @@ Os modos `reuse` materializam as respostas congeladas de `fixtures/llm/` e
 regeneram os demais resultados. Assim, a validação não depende de credencial,
 disponibilidade externa ou variação de uma nova resposta do modelo.
 
-O modo da Fase 3 termina no pacote de avaliação assistida. Os gráficos finais
-só devem ser gerados após revisão humana independente, conforme o manual.
+O modo da Fase 3 termina no pacote de avaliação assistida. O estudo original
+utilizou revisão e ratificação pelo próprio autor, sem segundo avaliador
+independente; esse pacote ratificado não integra o repositório. Gráficos só são
+gerados quando o executor fornece localmente um arquivo de avaliação validado,
+conforme o manual.
 
 ## Regenerar respostas pela API
 
@@ -94,8 +97,10 @@ textual.
 - 2.995 eventos sintéticos e 500 casos;
 - 150 casos com desvios controlados;
 - 50 comunicações do experimento principal;
+- 100 comunicações da Fase 3;
 - 15 diagnósticos congelados no pipeline principal;
 - 40 diagnósticos congelados na Fase 3;
+- prompts distintos do pipeline principal e da Fase 3 documentados;
 - validação de `case_id` e de identificadores de evidência;
 - manifestos SHA-256 dos arquivos publicados;
 - verificação automática contra credenciais, caminhos locais e materiais fora

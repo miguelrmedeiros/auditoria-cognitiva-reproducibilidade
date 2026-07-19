@@ -1,7 +1,7 @@
 # Instrumento De Avaliacao Humana Da Fase 3
 
 Data: 2026-07-07
-Status: **preparada para uso**
+Status: **executado com preenchimento assistido e ratificação pelo autor**
 
 ## Objetivo
 
@@ -165,6 +165,22 @@ Regras criticas:
 7. Registrar casos inadequados, parcialmente adequados e adequados.
 8. Registrar as limitacoes metodologicas da avaliacao junto aos resultados.
 
+## Procedimento Executado No Estudo
+
+O preenchimento inicial dos 40 diagnósticos foi automatizado por regras
+heurísticas implementadas com assistência do OpenAI Codex. Essas regras
+atribuíram pontuações preliminares com base em elementos esperados no texto,
+identificadores de evidência, recomendações e limites declarados. O autor
+revisou os diagnósticos contra o resumo do event log e as comunicações de cada
+caso e ratificou o resultado consolidado.
+
+Não houve segundo avaliador humano independente. As notas constituem avaliação
+interna assistida e ratificada pelo autor; não foram calculadas medidas de
+concordância entre avaliadores. O valor zero para `flag_alucinacao` significa
+que o autor não identificou, durante a revisão ratificada, afirmação sem suporte
+ou evidência externa ao contexto dos 40 casos. O preenchimento automático não
+deve ser interpretado como detector geral de alucinações.
+
 ## Campos Minimos Da Planilha De Avaliacao
 
 | Campo | Descricao |
@@ -199,4 +215,5 @@ Ao fim da avaliacao, devem ser consolidados:
 
 ## Decisao
 
-O instrumento de avaliacao humana da Fase 3 esta preparado para uso. O proximo passo operacional e selecionar ou gerar a amostra de 30 a 50 diagnosticos e preencher o template de avaliacao.
+O instrumento foi aplicado à amostra controlada de 40 diagnósticos. Uma segunda
+avaliação humana independente permanece recomendada para trabalhos futuros.

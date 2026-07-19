@@ -232,7 +232,14 @@ def semantic_metrics() -> tuple[dict[str, int], list[str]]:
 def prompt_controls() -> list[str]:
     errors: list[str] = []
     prompt_doc = (ROOT / "docs" / "prompts.md").read_text(encoding="utf-8")
-    for marker in ["Prompt De Sistema V0.1", "Template Do Usuario V0.1", "Regra Anti-Alucinacao"]:
+    for marker in [
+        "Prompt de sistema v0.1 — pipeline principal",
+        "Prompt de sistema v0.1 — Fase 3",
+        "Template do usuário v0.1 — pipeline principal",
+        "Template do usuário v0.1 — Fase 3",
+        "Regra Anti-Alucinacao",
+        "sem_desvio",
+    ]:
         if marker not in prompt_doc:
             errors.append(f"missing prompt documentation marker: {marker}")
     for script_name in ["generate_llm_diagnostics.py", "generate_phase3_llm_diagnostics.py"]:
